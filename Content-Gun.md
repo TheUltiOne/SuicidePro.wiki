@@ -38,4 +38,4 @@ content_gun_config:
     cleanup_time: 30
 ```
 # How to obtain
-You can obtain the Content Gun using `.contentgun` in your console (` or ~). It requires the `cg.give` Exiled permission.
+You can obtain the Content Gun using `.contentgun` in your console (~). It requires the `cg.give` Exiled permission.
