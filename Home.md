@@ -9,3 +9,6 @@ It is for **Exiled 4.2.5**. I do not plan to make an **Exiled 5** version until 
 
 # Navigation
 There is a **navigation bar** on the right side of this page. You can use it to navigate to a page that suits whatever you need.
+
+# Download
+You can download the **latest version** [here](https://github.com/TheUltiOne/SuicidePro/releases/latest)
