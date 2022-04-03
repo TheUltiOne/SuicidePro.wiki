@@ -1,5 +1,6 @@
 # About the plugin
 This plugin is a way to **_kill yourself_** in a special style making you unique from others.
+It is for **Exiled 4.2.5**. I do not plan to make an **Exiled 5** version until I update my server. If you want to update it however, feel free and create a pull request.
 ## Features
 - Extensive config for each **kill yourself** variant
 - Add your own ways to **kill yourself** without any code
