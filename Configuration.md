@@ -10,6 +10,8 @@ When the plugin is installed, in the config, will be a few variants added by def
 * **Backflip**: Does a backflip
 * **???**: Honestly I just put big numbers in velocity for this no idea what happens
 ### How to configure a variant
+_**Note:** this also works with Custom Effect variants_
+
 Since there is no description for variant configs, I will explain them here:
 ```yml
 # Info for the ragdoll
