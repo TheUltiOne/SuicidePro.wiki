@@ -55,7 +55,7 @@ These are pre-coded variants, which you can edit a little (with velocity, etc). 
 ### How to add your own
 _**NOTE**: this requires coding skills in C#_
 
-Clone the repository or download it's source code. Open the `.sln` file with your IDE of choice. Add the references you need to add and you're good to go to start coding.
+Clone the repository or download it's source code ([here if you can't clone](https://github.com/TheUltiOne/SuicidePro/archive/refs/heads/master.zip)). Open the `.sln` file with your IDE of choice. Add the references you need to add and you're good to go to start coding.
 Open the `Handlers` folder, then `CustomEffect`, then `Effect`, and add a new class.
 You can copy and paste this template for the class.
 ```cs
