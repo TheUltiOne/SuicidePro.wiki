@@ -46,3 +46,38 @@ banned_roles:
 delay: 0
 ```
 ### How to add your own variant
+Just copy and paste any variant and change whatever you want to change.
+## Custom Suicide Variants
+### Description
+These are pre-coded variants, which you can edit a little (with velocity, etc). By default, only one is coded, which is `explosion`, which creates an explosion that does not do any damage or break doors. It's only a visual
+### How to add your own
+_**NOTE**: this requires coding skills in C#_
+
+Clone the repository or download it's source code. Open the `.sln` file with your IDE of choice. Add the references you need to add and you're good to go to start coding.
+Open the `Handlers` folder, then `CustomEffect`, then `Effect`, and add a new class.
+You can copy and paste this template for the class.
+```cs
+using Exiled.API.Features;
+using Exiled.API.Features.Items;
+
+namespace SuicidePro.Handlers.CustomEffect.Effect
+{
+    public class Template : CustomEffect
+    {
+        public override string Id { get; set; } = "template";
+
+        public override void Use(Player player)
+        {
+             // code goes here
+        }
+    }
+}
+```
+
+Change the name of the class and the Id to whatever you want. Inside of the `Use(Player player)` method, add whatever you want for special cosmetic effects. Note that the plugin already kills the player for you. You can look at the `Explode.cs` class for an example. There is a provided `player` argument which is the player that used the command.
+
+Note that there is a `Config` property to all `CustomEffect` classes which may help you.
+
+Once you're done coding the `Use()` method, open the Configuration folder and open the `Config.cs` class. Scroll down until you find the `CustomEffects` dictionary, and add default config for your effect. Note that the key must be the `Id` you specified in the class.
+
+After that, you're **good to go**. Hop ingame and try out your effect.
