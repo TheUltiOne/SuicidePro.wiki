@@ -85,7 +85,7 @@ public <ClassName> MyExampleEffect { get; set; } = new <ClassName>();
 With my example, it would be
 ```cs
 public Template TemplateEffect { get; set; } = new TemplateEffect();
-```.
+```
 
 After that, go to your `OnEnabled` method in your `Plugin` class.
 Add this:
