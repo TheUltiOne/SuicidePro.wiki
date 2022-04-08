@@ -96,6 +96,7 @@ which for my example, makes my OnEnabled look like this
 ```cs
 public override void OnEnabled() {
     Config.TemplateEffect.Register();
+    base.OnEnabled();
 }
 ```
 
