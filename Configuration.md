@@ -12,7 +12,7 @@ When the plugin is installed, in the config, will be a few variants added by def
 ### How to configure a variant
 _**Note:** this also works with Custom Effect variants_
 
-Since there is no description for variant configs, I will explain them here:
+There are now descriptions in the config file. For cleaner reference, here it is.
 ```yml
 # Info for the ragdoll
 damage_handler:
@@ -55,14 +55,12 @@ These are pre-coded variants, which you can edit a little (with velocity, etc). 
 ### How to add your own
 _**NOTE**: this requires coding skills in C#_
 
-Clone the repository or download it's source code ([here if you can't clone](https://github.com/TheUltiOne/SuicidePro/archive/refs/heads/master.zip)). Open the `.sln` file with your IDE of choice. Add the references you need to add and you're good to go to start coding.
-Open the `Handlers` folder, then `CustomEffect`, then `Effect`, and add a new class.
-You can copy and paste this template for the class.
+Create a class, make it inherit SuicidePro.API.CustomEffect. Override Id and Use()
 ```cs
 using Exiled.API.Features;
 using Exiled.API.Features.Items;
 
-namespace SuicidePro.Handlers.CustomEffect.Effect
+namespace MyCoolEpicPlugin.Effects
 {
     public class Template : CustomEffect
     {
@@ -80,6 +78,25 @@ Change the name of the class and the Id to whatever you want. Inside of the `Use
 
 Note that there is a `Config` property to all `CustomEffect` classes which may help you.
 
-Once you're done coding the `Use()` method, open the Configuration folder and open the `Config.cs` class. Scroll down until you find the `CustomEffects` dictionary, and add default config for your effect. Note that the key must be the `Id` you specified in the class.
+Once you're done coding the `Use()` method, open your `Config` class. Go to it, and add a new property, like this
+```
+public <ClassName> MyExampleEffect { get; set; } = new <ClassName>();
+```
+With my example, it would be
+```cs
+public Template TemplateEffect { get; set; } = new TemplateEffect();
+```.
+
+After that, go to your `OnEnabled` method in your `Plugin` class.
+Add this:
+```cs
+Config.MyExampleEffect.Register();
+```
+which for my example, makes my OnEnabled look like this
+```cs
+public override void OnEnabled() {
+    Config.TemplateEffect.Register();
+}
+```
 
 After that, you're **good to go**. Hop ingame and try out your effect.
