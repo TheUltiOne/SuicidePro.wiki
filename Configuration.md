@@ -51,7 +51,7 @@ delay: 0
 Just copy and paste any variant and change whatever you want to change.
 ## Custom Suicide Variants
 ### Description
-These are pre-coded variants, which you can edit a little (with velocity, etc). By default, only one is coded, which is `explosion`, which creates an explosion that does not do any damage or break doors. It's only a visual
+These are pre-coded variants, which you can edit a little (with velocity, etc). By default, a few are bundled with the plugin, for example `explosion`, which creates an explosion that does not do any damage or break doors. It's only a visual
 ### How to add your own
 _**NOTE**: this requires coding skills in C#_
 
