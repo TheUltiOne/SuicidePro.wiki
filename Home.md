@@ -1,10 +1,10 @@
 # About the plugin
 This plugin is a way to **_kill yourself_** in a special style making you unique from others.
-It is for **Exiled 4.2.5** and **Exiled 5**. There are both `.dll`s in the download page. For devs who want to look at the source code, check out the correct branch (`master` for Exiled 4, `exiled5` is the other one)
+It is for **Exiled 5**. The `.dll` is in the download page.
 ## Features
 - Extensive config for each **kill yourself** variant
 - Add your own ways to **kill yourself** without any code
-- Add special _custom_ **kill yourself** variants if you're a developer
+- Add special _custom_ **kill yourself** variants if you're a developer with an API
 - A content gun I added for no reason (see content gun page for more information).
 
 # Navigation
